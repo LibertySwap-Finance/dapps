@@ -492,7 +492,7 @@
       "url": "https://hexity.jolt.build/dashboard",
       "name": "Hexity.Jolt.Build",
       "icon": "https://raw.githubusercontent.com/libertyswap-finance/dapps/main/dapp-logo/hexity.jolt.build.png",
-      "description": "Three ways to move capital — swap & limit, automated Queue DCA, or direct OTC execution on PulseChain",
+      "description": "Trustless, non-custodial pooled mining for HEX — max out T-Shares, share gas overhead, and mint liquid stHEX receipt tokens",
       "twitter": "JoltDOTBuild",
       "category": "Dexes"
     }
