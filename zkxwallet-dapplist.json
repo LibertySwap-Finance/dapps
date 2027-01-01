@@ -1,10 +1,10 @@
 {
   "name": "ZKX Wallet Dapps",
-  "timestamp": "2026-08-27T20:32:33.533Z",
+  "timestamp": "2027-01-01T02:29:25.000Z",
   "version": {
     "major": 1,
     "minor": 0,
-    "patch": 7
+    "patch": 8
   },
   "logoURI": "https://raw.githubusercontent.com/libertyswap-finance/dapps/main/libertyswap-icon.svg",
 
@@ -13,11 +13,23 @@
       "id": "gopulse.com",
       "url": "https://gopulse.com",
       "name": "GoPulse",
-      "icon": "https://gopulse.com/brands/gopulse/android-icon-192x192.png",
+      "icon": "https://raw.githubusercontent.com/libertyswap-finance/dapps/main/dapp-logo/gopulse.jpeg",
       "description": "Fast and low-fee USDC decentralized exchange platform. Swap USDC securely and efficiently on PulseChain.",
       "chainIds": [369],
       "category": "Dexes",
       "twitter": ""
+    },
+    {
+      "id": "pulsechaincash.com",
+      "url": "https://pulsechaincash.com/",
+      "name": "Pulsechain Cash",
+      "icon": "https://raw.githubusercontent.com/LibertySwap-Finance/app-tokens/main/token-logo/0xA4dB26f930b8Dae7C3f8bA6546484cdD3dc51be0.png",
+      "description": "Maintaining financial privacy is essential to preserving our freedom",
+      "chainIds": [
+        369
+      ],
+      "category": "Dexes",
+      "twitter": "pulsechaincash"
     },
     {
       "id": "app.libertyswap.finance",
@@ -55,11 +67,33 @@
       "url": "https://dex.libertyswap.finance",
       "name": "Liberty DEX",
       "icon": "https://raw.githubusercontent.com/libertyswap-finance/dapps/main/dapp-logo/libertyswap.png",
-      "description": "The premier PulseChain DEX aggregator featuring intent-based execution and built-in MEV protection. Enjoy a seamless trading experience with zero fees and optimal price routing across the entire ecosystem.",
+      "description": "Zero-fee, gasless PulseChain DEX with MEV protection, enabling seamless intent-based cross-chain swaps through optimized liquidity routing.",
+      "chainIds": [369],
+      "category": "Dexes",
+      "twitter": "LibertySwapFi"
+    },
+    {
+      "id": "launchpad.libertyswap.finance",
+      "url": "https://launchpad.libertyswap.finance",
+      "name": "Liberty Launchpad",
+      "icon": "https://raw.githubusercontent.com/libertyswap-finance/dapps/main/dapp-logo/libertyswap.png",
+      "description": "Pump.fun-style token launch platform running on PulseChain",
       "chainIds": [
         369
       ],
-      "category": "Dexs",
+      "category": "Markets",
+      "twitter": "LibertySwapFi"
+    },
+    {
+      "id": "lend.libertyswap.finance",
+      "url": "https://lend.libertyswap.finance",
+      "name": "Liberty Lend",
+      "icon": "https://raw.githubusercontent.com/libertyswap-finance/dapps/main/dapp-logo/libertyswap.png",
+      "description": "Lending platform running on PulseChain",
+      "chainIds": [
+        369
+      ],
+      "category": "DeFi",
       "twitter": "LibertySwapFi"
     },
     {
@@ -76,7 +110,7 @@
         42161,
         137
       ],
-      "category": "Dexs",
+      "category": "Dexes",
       "twitter": "LibertySwapFi"
     },
     {
@@ -205,21 +239,6 @@
       "twitter": "decentraland"
     },
     {
-      "id": "spooky.fi",
-      "url": "https://spooky.fi",
-      "name": "SpookySwap",
-      "icon": "https://static.debank.com/image/project/logo_url/ftm_spookyswap/d14381e7154b7cfecaa8ba7887e73b95.png",
-      "description": "Farm BOO with Spooky LP Tokens",
-      "category": "Dexes",
-      "chainIds": [
-        250,
-        199,
-        146,
-        7332
-      ],
-      "twitter": "SpookySwap"
-    },
-    {
       "id": "looksrare.org",
       "url": "https://looksrare.org",
       "name": "LooksRare",
@@ -246,16 +265,19 @@
       "name": "Finvesta",
       "icon": "https://finvesta.eco/favicon.png",
       "description": "Finvesta Eco Exchange is a self-custodial, browser-executed V3 interface for PulseChain",
+      "chainIds": [
+        369
+      ],
       "twitter": "Finvesta",
       "category": "Dexes"
     },
     {
-      "id": "app.debridge.finance",
-      "url": "https://app.debridge.finance",
+      "id": "app.debridge.com",
+      "url": "https://app.debridge.com",
       "name": "deBridge",
       "icon": "https://static.debank.com/image/project/logo_url/arb_debridge/6cfd59d36a4a6c077623960a384ca889.png",
       "description": "Interoperability for High Performance dApps",
-      "twitter": "deBridgeFinance",
+      "twitter": "deBridge",
       "category": "Cross-Chain"
     },
     {
@@ -323,7 +345,7 @@
     },
     {
       "id": "puffer.fi",
-      "url": "https://quest.puffer.fi",
+      "url": "https://app.puffer.fi",
       "name": "Puffer",
       "icon": "https://static.debank.com/image/project/logo_url/puffer/4b532754bce22c0ba7fcaa3c1ac37d31.png",
       "description": "Native liquid Ethereum restaking supercharged by EigenLayer.",
@@ -394,22 +416,13 @@
       "category": "Bridge"
     },
     {
-      "id": "tally.xyz",
-      "url": "https://www.tally.xyz",
-      "name": "Tally",
-      "icon": "https://static.debank.com/image/project/logo_url/tally/06a3db08a2d9039c50b1d12d25d15570.png",
-      "description": "DAO operations and governance management platform.",
-      "twitter": "tallyxyz",
+      "id": "cactushq.xyz",
+      "url": "https://cactushq.xyz",
+      "name": "Cactus",
+      "icon": "https://cactushq.xyz/brand/cactus-safe.svg",
+      "description": "Formerly Tally. DAO operations and governance management platform.",
+      "twitter": "CactusHQxyz",
       "category": "DAO Tooling"
-    },
-    {
-      "id": "questn.com",
-      "url": "https://app.questn.com",
-      "name": "QuestN",
-      "icon": "https://static.debank.com/image/project/logo_url/questn/0be6e43e24ec5a9b54a0793738b15ebd.png",
-      "description": "Marketing, Growth and Analysis For Web3.",
-      "twitter": "QuestN_com",
-      "category": "Growth / Social"
     },
     {
       "id": "thirdweb.com",
@@ -439,15 +452,6 @@
       "category": "Identity"
     },
     {
-      "id": "angle.money",
-      "url": "https://app.angle.money",
-      "name": "Angle Protocol",
-      "icon": "https://static.debank.com/image/project/logo_url/angle/306ffce483295499c5b62e264148d468.png",
-      "description": "Borrow, earn, and spend Euros onchain powered by Angle.",
-      "twitter": "AngleProtocol",
-      "category": "Stablecoin / DeFi"
-    },
-    {
       "id": "hey.xyz",
       "url": "https://hey.xyz",
       "name": "Hey",
@@ -457,20 +461,14 @@
       "category": "Social"
     },
     {
-      "id": "baseswap.fi",
-      "url": "https://baseswap.fi",
-      "name": "BaseSwap",
-      "icon": "https://static.debank.com/image/dapp/logo_url/ac6367301d0f398ffb3cdbdf38c1cb15/ac6367301d0f398ffb3cdbdf38c1cb15.png",
-      "description": "Leading DEX on Base Chain with staking and farming.",
-      "twitter": "BaseSwapDEX",
-      "category": "Dexes"
-    },
-    {
       "id": "jolt.build",
       "url": "https://app.jolt.build/",
       "name": "Jolt.Build",
       "icon": "https://raw.githubusercontent.com/libertyswap-finance/dapps/main/dapp-logo/JoltBuild_logo.png",
       "description": "Three ways to move capital — swap & limit, automated Queue DCA, or direct OTC execution on PulseChain",
+      "chainIds": [
+        369
+      ],
       "twitter": "JoltDOTBuild",
       "category": "Dexes"
     },
@@ -480,9 +478,11 @@
       "name": "Hexity.Jolt.Build",
       "icon": "https://raw.githubusercontent.com/libertyswap-finance/dapps/main/dapp-logo/hexity.jolt.build.png",
       "description": "Trustless, non-custodial pooled mining for HEX — max out T-Shares, share gas overhead, and mint liquid stHEX receipt tokens",
+      "chainIds": [
+        369
+      ],
       "twitter": "JoltDOTBuild",
       "category": "Dexes"
     }
-  ],
-  "logoURI": "https://raw.githubusercontent.com/libertyswap-finance/dapps/main/libertyswap-icon.svg"
+  ]
 }
